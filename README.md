@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Ella — BUT Informatique, creative coding" width="100%" />
+<img src="assets/banner.svg" alt="Ella — BUT Informatique" width="100%" />
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=pellatarte&label=visites&color=a855f7&style=for-the-badge" alt="visites" />
